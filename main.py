@@ -1,6 +1,7 @@
 from agent import agent
 
-result = agent.run_sync("hva er 2+2?")
+
+result = agent.run_sync("bruk verktøyer add_numbers og regn ut 234 + 213")
 
 print(result.output)
 
