@@ -6,7 +6,7 @@ from tools.math_tools import add_numbers
 
 
 model = OllamaModel(
-    'qwen3.5:4b', provider=OllamaProvider(base_url='http://localhost:11434/v1')
+    'qwen3.5:2b', provider=OllamaProvider(base_url='http://localhost:11434/v1')
 )
 
 agent = Agent(
